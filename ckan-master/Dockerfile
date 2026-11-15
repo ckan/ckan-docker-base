@@ -13,7 +13,7 @@ ARG PYTHON_VERSION=3.14
 # └─────────────────────────────────────────────────────────────┘
 
 
-FROM python:${PYTHON_VERSION}-slim-bookworm AS builder
+FROM python:${PYTHON_VERSION}-slim-trixie AS builder
 
 # Tag passed through via build.sh or GitHub Actions
 ARG CKAN_REF
@@ -64,7 +64,7 @@ RUN pip3 install -U pip && \
 # └─────────────────────────────────────────────────────────────┘
 
 
-FROM python:${PYTHON_VERSION}-slim-bookworm AS base
+FROM python:${PYTHON_VERSION}-slim-trixie AS base
 
 # Tag passed through via build.sh or GitHub Actions
 ARG CKAN_REF

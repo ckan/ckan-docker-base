@@ -10,10 +10,10 @@ The following CKAN versions are available in base or dev forms. They are disting
 
 | CKAN Version | Type |  Base image | Docker tag | Notes |
 | --- | --- | --- | --- | --- |
-| **2.12.x** | **base image** | `python:3.14-slim-bookworm` | `ckan/ckan-base:2.12`, `ckan/ckan-base:2.12.1`, `ckan/ckan-base:2.12-py3.14`, `ckan/ckan-base:2.12.1-py3.14`          |  |
-| **2.12.x** | **dev image**  | `python:3.14-slim-bookworm` | `ckan/ckan-dev:2.12`, `ckan/ckan-dev:2.12.1`, `ckan/ckan-dev:2.12-py3.14`, `ckan/ckan-dev:2.12.1-py3.14`            |  |
-| 2.11.x | base image | `python:3.10-slim-bookworm` | `ckan/ckan-base:2.11`, `ckan/ckan-base:2.11.7`, `ckan/ckan-base:2.11-py3.10`, `ckan/ckan-base:2.11.7-py3.10`          |  |
-| 2.11.x | dev image  | `python:3.10-slim-bookworm` | `ckan/ckan-dev:2.11`, `ckan/ckan-dev:2.11.7`, `ckan/ckan-dev:2.11-py3.10`, `ckan/ckan-dev:2.11.7-py3.10`            |  |
+| **2.12.x** | **base image** | `python:3.14-slim-trixie` | `ckan/ckan-base:2.12`, `ckan/ckan-base:2.12.1`, `ckan/ckan-base:2.12-py3.14`, `ckan/ckan-base:2.12.1-py3.14`          |  |
+| **2.12.x** | **dev image**  | `python:3.14-slim-trixie` | `ckan/ckan-dev:2.12`, `ckan/ckan-dev:2.12.1`, `ckan/ckan-dev:2.12-py3.14`, `ckan/ckan-dev:2.12.1-py3.14`            |  |
+| 2.11.x | base image | `python:3.10-slim-trixie` | `ckan/ckan-base:2.11`, `ckan/ckan-base:2.11.7`, `ckan/ckan-base:2.11-py3.11`, `ckan/ckan-base:2.11.7-py3.11`          |  |
+| 2.11.x | dev image  | `python:3.10-slim-trixie` | `ckan/ckan-dev:2.11`, `ckan/ckan-dev:2.11.7`, `ckan/ckan-dev:2.11-py3.11`, `ckan/ckan-dev:2.11.7-py3.11`            |  |
 
 The following legacy versions are **no longer supported**:
 
