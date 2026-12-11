@@ -98,6 +98,9 @@ RUN pip3 install -U "setuptools==81" && \
     # Create and update CKAN config
     ckan generate config ${CKAN_INI} && \
     ckan config-tool ${CKAN_INI} "beaker.session.secret = " && \
+    ckan config-tool ${CKAN_INI} "beaker.session.validate_key = " && \
+    ckan config-tool ${CKAN_INI} "beaker.session.data_serializer = json" && \
+    ckan config-tool ${CKAN_INI} "beaker.session.invalidate_corrupt = true" && \
     ckan config-tool ${CKAN_INI} "ckan.plugins = ${CKAN__PLUGINS}"
 
 # Create a local user and group to run the app

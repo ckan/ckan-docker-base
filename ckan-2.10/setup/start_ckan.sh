@@ -18,6 +18,15 @@ then
     ckan config-tool $CKAN_INI "api_token.jwt.decode.secret=${JWT_SECRET}"
 fi
 
+# Set up the key used by Beaker to sign the session cookie. If set, it is used
+# instead of beaker.session.secret, so it must be unique to each deployment
+# This can be overriden using a CKAN___BEAKER__SESSION__VALIDATE_KEY env var
+if grep -qE "^beaker.session.validate_key ?= ?$" $CKAN_INI
+then
+    echo "Setting beaker.session.validate_key in ini file"
+    ckan config-tool $CKAN_INI "beaker.session.validate_key=$(python3 -c 'import secrets; print(secrets.token_urlsafe())')"
+fi
+
 # Run the prerun script to init CKAN and create the default admin user
 python3 prerun.py
 
