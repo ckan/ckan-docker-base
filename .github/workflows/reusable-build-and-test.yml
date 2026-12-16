@@ -126,4 +126,4 @@ jobs:
             -e CKAN_INI=/srv/app/src/ckan/test-core.ini \
             --entrypoint "" \
             ckan-dev-${{ inputs.ckan-major-version }}-local \
-            pytest --ckan-ini=/srv/app/src/ckan/test-core.ini -v /srv/app/src/ckan/ckan/tests/controllers/test_package.py::TestPackageNew
+            pytest --ckan-ini=/srv/app/src/ckan/test-core.ini -v /srv/app/src/ckan/ckan/tests/controllers/test_package.py::TestPackageEdit
