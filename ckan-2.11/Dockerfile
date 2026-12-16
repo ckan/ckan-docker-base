@@ -1,5 +1,5 @@
 ARG ENV=base
-ARG PYTHON_VERSION
+ARG PYTHON_VERSION=3.11
 
 FROM python:${PYTHON_VERSION}-slim-bookworm AS python
 
