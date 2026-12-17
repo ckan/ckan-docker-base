@@ -1,7 +1,7 @@
 ARG ENV=base
 ARG PYTHON_VERSION=3.11
 
-FROM python:${PYTHON_VERSION}-slim-bookworm AS python
+FROM python:${PYTHON_VERSION}-slim-trixie AS python
 
 
 # ┌─────────────────────────────────────────────────────────────┐
